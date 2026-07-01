@@ -1,0 +1,20 @@
+## Build and output folders
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+
+## Visual Studio cache and settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Logs
+logs/
+*.log
+
+## User secrets configuration folder (should never be in workspace)
+secrets.json
